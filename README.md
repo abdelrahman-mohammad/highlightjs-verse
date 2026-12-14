@@ -1,7 +1,7 @@
 # highlightjs-verse
 
 [![npm version](https://img.shields.io/npm/v/highlightjs-verse.svg)](https://www.npmjs.com/package/highlightjs-verse)
-[![CI](https://github.com/abdelrahman-mohammad/highlightjs-verse/actions/workflows/ci.yml/badge.svg)](https://github.com/abdelrahman-mohammad/highlightjs-verse/actions/workflows/ci.yml)
+[![CI](https://github.com/vukefn/highlightjs-verse/actions/workflows/ci.yml/badge.svg)](https://github.com/vukefn/highlightjs-verse/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 [Verse](https://dev.epicgames.com/documentation/en-us/uefn/verse-language-reference) language grammar and theme for [highlight.js](https://highlightjs.org/).

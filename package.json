@@ -46,10 +46,10 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/abdelrahman-mohammad/highlightjs-verse.git"
+        "url": "git+https://github.com/vukefn/highlightjs-verse.git"
     },
     "bugs": {
-        "url": "https://github.com/abdelrahman-mohammad/highlightjs-verse/issues"
+        "url": "https://github.com/vukefn/highlightjs-verse/issues"
     },
-    "homepage": "https://github.com/abdelrahman-mohammad/highlightjs-verse#readme"
+    "homepage": "https://github.com/vukefn/highlightjs-verse#readme"
 }
