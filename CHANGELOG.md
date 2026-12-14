@@ -48,9 +48,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - 33 tests covering all token types
 - GitHub Actions CI (Node 18/20/22) and automated npm release workflow
 
-[Unreleased]: https://github.com/abdelrahman-mohammad/highlightjs-verse/compare/v1.3.0...HEAD
-[1.3.0]: https://github.com/abdelrahman-mohammad/highlightjs-verse/compare/v1.2.1...v1.3.0
-[1.2.1]: https://github.com/abdelrahman-mohammad/highlightjs-verse/compare/v1.2.0...v1.2.1
+[Unreleased]: https://github.com/vukefn/highlightjs-verse/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/vukefn/highlightjs-verse/compare/v1.2.1...v1.3.0
+[1.2.1]: https://github.com/vukefn/highlightjs-verse/compare/v1.2.0...v1.2.1
 
-[#10]: https://github.com/abdelrahman-mohammad/highlightjs-verse/issues/10
-[#11]: https://github.com/abdelrahman-mohammad/highlightjs-verse/issues/11
+[#10]: https://github.com/vukefn/highlightjs-verse/issues/10
+[#11]: https://github.com/vukefn/highlightjs-verse/issues/11

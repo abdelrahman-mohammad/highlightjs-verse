@@ -5,7 +5,7 @@ Thanks for your interest in contributing to `highlightjs-verse`!
 ## Development Setup
 
 ```bash
-git clone https://github.com/abdelrahman-mohammad/highlightjs-verse.git
+git clone https://github.com/vukefn/highlightjs-verse.git
 cd highlightjs-verse
 npm install
 ```
